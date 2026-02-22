@@ -1,0 +1,11 @@
+C:\Users\SEG\Desktop\MobileStore\MobileStore.Domain\bin\Debug\net9.0\MobileStore.Domain.deps.json
+C:\Users\SEG\Desktop\MobileStore\MobileStore.Domain\bin\Debug\net9.0\MobileStore.Domain.dll
+C:\Users\SEG\Desktop\MobileStore\MobileStore.Domain\bin\Debug\net9.0\MobileStore.Domain.pdb
+C:\Users\SEG\Desktop\MobileStore\MobileStore.Domain\obj\Debug\net9.0\MobileStore.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SEG\Desktop\MobileStore\MobileStore.Domain\obj\Debug\net9.0\MobileStore.Domain.AssemblyInfoInputs.cache
+C:\Users\SEG\Desktop\MobileStore\MobileStore.Domain\obj\Debug\net9.0\MobileStore.Domain.AssemblyInfo.cs
+C:\Users\SEG\Desktop\MobileStore\MobileStore.Domain\obj\Debug\net9.0\MobileStore.Domain.csproj.CoreCompileInputs.cache
+C:\Users\SEG\Desktop\MobileStore\MobileStore.Domain\obj\Debug\net9.0\MobileStore.Domain.dll
+C:\Users\SEG\Desktop\MobileStore\MobileStore.Domain\obj\Debug\net9.0\refint\MobileStore.Domain.dll
+C:\Users\SEG\Desktop\MobileStore\MobileStore.Domain\obj\Debug\net9.0\MobileStore.Domain.pdb
+C:\Users\SEG\Desktop\MobileStore\MobileStore.Domain\obj\Debug\net9.0\ref\MobileStore.Domain.dll

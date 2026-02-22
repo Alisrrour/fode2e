@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "MobileStore.Domain/1.0.0": {
+        "runtime": {
+          "MobileStore.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MobileStore.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
